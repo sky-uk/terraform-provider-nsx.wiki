@@ -2,7 +2,7 @@ The SECURITY_GROUP resource allows the creation of Security Groups for use by
 service policies. Currently this will only have the one security tag to compare 
 on within the group.
 
-### Example Usage
+#### Example Usage
 
 ```terra
 resource "nsx_security_group" "web" {
@@ -16,7 +16,7 @@ resource "nsx_security_group" "web" {
 }
 ```
 
-### Argument Reference
+#### Argument Reference
 
 The following arguments are supported:
 
