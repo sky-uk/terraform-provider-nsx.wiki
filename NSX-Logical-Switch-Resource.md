@@ -1,7 +1,7 @@
 The LOGICAL_SWITCH resource allows the creation and management of a logical
 switch (sometimes virtual wire, port group or universal switch).
 
-### Example Usage
+#### Example Usage
 
 ```terra
 resource "nsx_logical_switch" "virtual_wire" {
@@ -12,7 +12,7 @@ resource "nsx_logical_switch" "virtual_wire" {
 }
 ```
 
-### Argument Reference
+#### Argument Reference
 
 The following arguments are supported:
  
