@@ -1,7 +1,7 @@
 The DHCP_RELAY resource allows the creation and management of a DHCP
 relay for an edge interface on the Distributed Logical Router (DLR).
 
-### Example Usage
+#### Example Usage
 
 ```terra
 resource "nsx_dhcp_relay" "dhcp_relay" {
@@ -13,7 +13,7 @@ resource "nsx_dhcp_relay" "dhcp_relay" {
 }
 ```
 
-### Argument Reference
+#### Argument Reference
 
 The following arguments are supported:
 
