@@ -1,4 +1,4 @@
-#### Authentication
+### Authentication
 
 The NSX provider offers flexible means of providing credentials for
 authentication.  The following methods are supported, in this order and
@@ -41,7 +41,7 @@ $ export NSXSERVER='apnsx020'
 $ terraform plan
 ```
 
-##### <a name="provider-argument-reference"></a> Argument Reference
+### <a name="provider-argument-reference"></a> Argument Reference
 
 The following arguments are supported in the `provider` block:
 
