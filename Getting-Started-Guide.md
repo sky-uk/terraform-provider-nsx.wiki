@@ -1,7 +1,6 @@
 ## Installation
 
-These instructions were tested against version 1.6.2 of Go and Terraform
-version 0.6.16.
+These instructions were tested against version 1.8 of Go and Terraform version 0.8.8
 
 Assuming that you have already got GOPATH setup
 (see https://golang.org/doc/code.html for details). Do the following:
