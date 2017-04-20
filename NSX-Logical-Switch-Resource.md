@@ -1,5 +1,3 @@
-## NSX_LOGICAL_SWITCH Resource
-
 The LOGICAL_SWITCH resource allows the creation and management of a logical
 switch (sometimes virtual wire, port group or universal switch).
 
