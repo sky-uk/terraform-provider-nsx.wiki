@@ -1,9 +1,7 @@
-## NSX_EDGE_INTERFACE Resource
-
 The EDGE_INTERFACE resource allows the creation and management of an edge
 interface on the Distributed Logical Router (DLR).
 
-### Example Usage
+#### Example Usage
 
 ```terra
 resource "nsx_edge_interface" "edge_interface" {
@@ -17,7 +15,7 @@ resource "nsx_edge_interface" "edge_interface" {
 }
 ```
 
-### Argument Reference
+#### Argument Reference
 
 The following arguments are supported:
  
