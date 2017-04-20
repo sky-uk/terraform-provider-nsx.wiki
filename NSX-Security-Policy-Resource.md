@@ -1,6 +1,6 @@
 The NSX Security Policy resource allows the creation of Security Policies for use by security groups. 
 
-### Example Usage
+#### Example Usage
 
 ```terra
 resource "nsx_security_policy" "web" {
@@ -11,7 +11,7 @@ resource "nsx_security_policy" "web" {
 }
 ```
 
-### Argument Reference
+#### Argument Reference
 
 The following arguments are supported:
 
@@ -26,7 +26,7 @@ The following arguments are supported:
 
 The SECURITY_POLICY_RULE creates rules on security policies.
 
-### Example Usage
+#### Example Usage
 
 ```terra
 resource "nsx_security_policy_rule" "web" {
@@ -39,7 +39,7 @@ resource "nsx_security_policy_rule" "web" {
 }
 ```
 
-### Argument Reference
+#### Argument Reference
 
 The following arguments are supported:
 
