@@ -1,7 +1,7 @@
 The SERVICE resource allows the creation of Services/Applications for use by
 service groups and service policies.
 
-### Example Usage
+#### Example Usage
 
 ```terra
 resource "nsx_service" "http" {
@@ -13,7 +13,7 @@ resource "nsx_service" "http" {
 }
 ```
 
-### Argument Reference
+#### Argument Reference
 
 The following arguments are supported:
 
