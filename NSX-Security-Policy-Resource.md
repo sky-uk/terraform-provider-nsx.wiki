@@ -22,10 +22,9 @@ The following arguments are supported:
  to.
 
 
-## NSX_SECURITY_POLICY_RULE resource
+### NSX_SECURITY_POLICY_RULE resource
 
 The SECURITY_POLICY_RULE creates rules on security policies.
-
 
 ### Example Usage
 
