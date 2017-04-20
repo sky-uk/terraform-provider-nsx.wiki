@@ -1,4 +1,4 @@
-## Installation
+#### Installation
 
 These instructions were tested against version 1.8 of Go and Terraform version 0.8.8
 
@@ -12,7 +12,7 @@ go get github.com/sky-uk/terraform-provider-nsx
 This will also build the binary and add the `terraform-provider-nsx`
 plugin into the `$GOPATH/bin`.
 
-## Example terraform template.
+#### Example terraform template.
 
 ```terra
 # Configure the VMware NSX Provider
