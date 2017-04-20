@@ -1,7 +1,7 @@
 The SECURITY_TAG resource allows the creation of Security Tags for use by
 security groups and virtual machines. 
 
-### Example Usage
+#### Example Usage
 
 ```terra
 resource "nsx_security_tag "web" {
@@ -10,7 +10,7 @@ resource "nsx_security_tag "web" {
 }
 ```
 
-### Argument Reference
+#### Argument Reference
 
 The following arguments are supported:
 
@@ -18,12 +18,14 @@ The following arguments are supported:
 * `desc` - (Required) A friendly description of the security tag.
 
 
+***
+
 ## NSX_SECURITY_TAG_ATTACHMENT Resource
 
 The SECURITY_TAG resource allows the attachment of Security Tags to 
 virtual machines. 
 
-### Example Usage
+#### Example Usage
 
 ```terra
 resource "nsx_security_tag_attachment "web" {
@@ -32,7 +34,7 @@ resource "nsx_security_tag_attachment "web" {
 }
 ```
 
-### Argument Reference
+#### Argument Reference
 
 The following arguments are supported:
 
