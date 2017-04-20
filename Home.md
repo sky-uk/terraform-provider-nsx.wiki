@@ -3,7 +3,7 @@ Welcome to the terraform-provider-nsx wiki!
 * [Getting Started Guide](https://github.com/sky-uk/terraform-provider-nsx/wiki/Getting-Started-Guide)
 * [Authentication](https://github.com/sky-uk/terraform-provider-nsx/wiki/Authentication)
 
-##### NSX Resources
+##### Vsphere NSX Resources
 * [DHCP Relay](https://github.com/sky-uk/terraform-provider-nsx/wiki/NSX-DHCP-Relay-Resource)
 * [EDGE Interface](https://github.com/sky-uk/terraform-provider-nsx/wiki/NSX-Edge-Interface-Resource)
 * [Security Group](https://github.com/sky-uk/terraform-provider-nsx/wiki/NSX-Security-Group-Resource)
