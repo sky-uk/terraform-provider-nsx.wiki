@@ -11,13 +11,13 @@ resource "nsx_security_group" "web" {
         membershipcriterialist {
             membershipoperator = "OR"
             criteriadetails {
-                criteriaoperator = "OR"
+                match = "OR"
                 key = "VM.SECURITY_TAG"
                 value = "tag_name"
                 criteria = "contains"
             }
             criteriadetails {
-                criteriaoperator = "OR"
+                match = "OR"
                 key = "VM.SECURITY_TAG"
                 value = "another_tag_name"
                 criteria = "contains"
