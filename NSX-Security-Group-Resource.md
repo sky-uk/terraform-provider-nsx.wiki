@@ -26,13 +26,13 @@ resource "nsx_security_group" "web" {
         membershipcriterialist { 
             membershipoperator = "OR"
             criteriadetails {
-                criteriaoperator = "OR"
+                match = "OR"
                 key = "VM.SECURITY_TAG"
                 value = "yet_another_tag_name"
                 criteria = "contains"
             }
             criteriadetails {
-                criteriaoperator = "OR"
+                match = "OR"
                 key = "VM.SECURITY_TAG"
                 value = "again_yet_another_tag_name"
                 criteria = "contains"
@@ -52,7 +52,7 @@ The following arguments are supported:
 * `membershipcriterialist` - (Required) List of membership criteria.
 * `membershipoperator` - (Required) Operator used between criteria in a membership list.
 * `criteriadetails` - (Required) List of attributes which makes up a criterion.
-* `criteriaoperator` - (Required) The membership criteria operator.
+* `match` - (Required) The membership criteria match operator.
 * `key` - (Required) The key in which the criteria should use to match.
 * `value` - (Required) The value in which the criteria should match.
 * `criteria` - (Required) How the criteria should match.
