@@ -26,3 +26,4 @@ The following arguments are supported:
 * `giaddress` - (Required) The GIAddress is the IP address of the gateway on the edge interface (nsx_edge_interface gateway value above).
 * `dhcpserverip` (Required) The IP address of the DHCP server to have requests
 relayed to.
+* `agent` - (Required) The  DHCP agents to use
