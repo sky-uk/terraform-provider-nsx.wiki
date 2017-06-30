@@ -31,6 +31,3 @@ relayed to.
 
 There is a builtin limitation on the API, that can be considered a pitfall while writing terraform templates, the number of ip addresses in ipsets + dhcpserverip cannot be greater than 16. 
  
-
-Feature	Create	Read	Update	Delete
-DHCP Relay	Y	Y	Y	Y
