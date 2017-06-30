@@ -10,4 +10,4 @@ Welcome to the VSphere NSX Terraform provider wiki!
 * [Security Policies](https://github.com/sky-uk/terraform-provider-nsx/wiki/NSX-Security-Policy-Resource)
 * [Security Tag](https://github.com/sky-uk/terraform-provider-nsx/wiki/NSX-Security-Tag-Resource)
 * [Service](https://github.com/sky-uk/terraform-provider-nsx/wiki/NSX-Service-Resource)
-* [Logical Switches aka virtualwires]  (https://github.com/sky-uk/terraform-provider-nsx/wiki/Logical-Switches)
+* [Logical Switches aka virtualwires](https://github.com/sky-uk/terraform-provider-nsx/wiki/Logical-Switches)
