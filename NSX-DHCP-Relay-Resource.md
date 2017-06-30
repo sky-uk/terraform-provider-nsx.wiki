@@ -4,12 +4,15 @@ relay for an edge interface on the Distributed Logical Router (DLR).
 #### Example Usage
 
 ```terra
-resource "nsx_dhcp_relay" "dhcp_relay" {
-    name = "tf_dhcp_relay"
-    edgeid = "edge-50"
-    vnicindex = "18"
-    giaddress = "10.152.163.1"
-    dhcpserverip = "10.152.160.10"
+resource "nsx_dhcp_relay" "name_for_resource" {
+  ipsets = ["ipset-3"]
+  fqdn = ["testdomain.paas.bskyb.com","testdomain2.paas.bskyb.com"]
+  edgeid       = "edge-5"
+  dhcpserverip = ["10.152.160.11","10.152.160.12"]
+  agent {
+       vnicindex="9"
+       giaddress="10.72.232.200"
+  }
 }
 ```
 
@@ -23,4 +26,3 @@ The following arguments are supported:
 * `giaddress` - (Required) The GIAddress is the IP address of the gateway on the edge interface (nsx_edge_interface gateway value above).
 * `dhcpserverip` (Required) The IP address of the DHCP server to have requests
 relayed to.
-
