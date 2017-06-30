@@ -1,6 +1,6 @@
 The DHCP_RELAY resource allows the creation and management of a DHCP
 relay for an edge interface on the Distributed Logical Router (DLR).
-
+All the CRUD functionalities are currently implemented.
 #### Example Usage
 
 ```terra
