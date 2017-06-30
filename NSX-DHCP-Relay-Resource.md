@@ -23,8 +23,12 @@ The following arguments are supported:
 * `fqdn`   - (Optional) - A list of up to 2 fqdns 
 * `edgeid` - (Required) The NSX Edge ID for the Distributed Logical Router (DLR) we wish to use.
 (nsx_edge_interface gateway value above).
-* `dhcpserverip` (Required) The IP address of the DHCP server to have requests
+* `dhcpserverip` (Required) - A list of the IP address of the DHCP servers to have requests
 relayed to.
 * `agent` - (Required) The  DHCP agents to use
    * `vnicindex` - (Required) The VNIC Index.
    * `giaddress` - (Required) The GIAddress is the IP address of the gateway on the edge interface 
+
+
+There is a builtin limitation on the API, that can be considered a pitfall while writing terraform templates, the number of ip addresses in ipsets + dhcpserverip cannot be greater than 16. 
+ 
