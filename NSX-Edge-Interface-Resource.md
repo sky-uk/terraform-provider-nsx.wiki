@@ -65,8 +65,8 @@ For each edge interface:
 * `interfacetype` - (Required) The interface type.
 * `mtu` - (Required) Max transfer unit for the network.
 * `addressgroups` - (Required) A list of address groups (*) - each item has these params:
-** `primaryaddress` - (Required) Gateway for network.
-** `subnetmask` - (Required) Subnet mask for network.
+  * `primaryaddress` - (Required) Gateway for network.
+  * `subnetmask` - (Required) Subnet mask for network.
 
 (*) Note: currently only one item is supported by NSX
 
