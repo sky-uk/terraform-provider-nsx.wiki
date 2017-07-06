@@ -9,6 +9,7 @@ resource "nsx_logical_switch" "virtual_wire" {
     name = "tf_test"
     tenantid = "tf_testid"
     scopeid = "vdnscope-19"
+    controlplanemode = "UNICAST_MODE"
 }
 ```
 
