@@ -23,3 +23,4 @@ The following arguments are supported:
 associated with.
 * `scopeid` - (Required) The ID of transport zone that the logical switch is
 to be associated with.
+* `controlplanemode` - (Required) The control plane mode to use with the logical switch. Typically this will be UNICAST_MODE. Other valid options are HYBRID_MODE and MULTICAST_MODE
