@@ -7,7 +7,7 @@ resource "nsx_security_policy" "web" {
        name = "tf_web_security_policy"
        description = "security policy for web role"
        precedence  = "55002"
-       securitygroups = ["${nsx_security_group.web.id}"]
+       securitygroups = ["security_group_id_1"]
 }
 ```
 
@@ -33,11 +33,11 @@ The SECURITY_POLICY_RULE creates rules on security policies.
 ```terra
 resource "nsx_security_policy_rule" "web" {
       name = "tf_web_security_policy_rule"
-      securitypolicyname = "${nsx_security_policy.security_policy_web.name}"
+      securitypolicyname = "security_policy_name"
       action = "allow"
       direction = "outbound"
-      securitygroupids = ["${nsx_security_group.web.id}"]
-      serviceids = ["${nsx_service.web.id}"]
+      securitygroupids = ["security_group_id_1","security_group_id_2"]
+      serviceids = ["service_id"]
 }
 ```
 
