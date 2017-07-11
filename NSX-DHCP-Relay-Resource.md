@@ -20,7 +20,7 @@ resource "nsx_dhcp_relay" "name_for_resource" {
 
 The following arguments are supported:
 * `ipsets` - (Optional) - A list containing the  ID of one ore more ipset objects  
-* `fqdn`   - (Optional) - A list of up to 2 fqdns 
+* `fqdn`   - (Required) - A list of up to 2 fqdns 
 * `edgeid` - (Required) The NSX Edge ID for the Distributed Logical Router (DLR) we wish to use.
 * `dhcpserverip` (Required) - A list of the IP address of the DHCP servers to have requests
 relayed to.
