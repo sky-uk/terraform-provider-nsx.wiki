@@ -49,5 +49,5 @@ The following arguments are supported:
 * `securitypolicyname` - (Required) Name of policy to attach to.
 * `action` - (Required) "ALLOW" or "BLOCK".
 * `direction` - (Required) "OUTBOUND" or "INBOUND".
-* `securitygroupids` - (Required for outbound direction) List of groups to add rule to.
-* `serviceids` - (Required) List of services to apply.
+* `securitygroupids` - (Required for outbound direction) Comma separated list of groups to add rule to.
+* `serviceids` - (Required) Comma separated list of services to apply.
