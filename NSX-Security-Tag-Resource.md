@@ -29,7 +29,8 @@ virtual machines.
 
 ```terra
 resource "nsx_security_tag_attachment "web" {
-    tagid = "securitytag-1"
+    name = "tf_security_tag_attachment_1"
+    tagid = ["securitytag-1","securitytag-2"]
     moid = "vm-1"
 }
 ```
@@ -37,6 +38,6 @@ resource "nsx_security_tag_attachment "web" {
 #### Argument Reference
 
 The following arguments are supported:
-
-* `tagid` - (Required) ID of security tag.
+* `name` - (Required) Name of security_tag_attachment resource for terraform.
+* `tagid` - (Required) Comma separated list of ID's of security tags.
 * `moid` - (Required) ID of vm.
