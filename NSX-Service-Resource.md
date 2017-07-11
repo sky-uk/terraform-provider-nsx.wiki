@@ -7,8 +7,8 @@ service groups and service policies.
 resource "nsx_service" "http" {
     name = "tf_service_http_80"
     scopeid = "globalroot-0"
-    desc = "TCP port 80 - http"
-    proto = "TCP"
+    description = "TCP port 80 - http"
+    protocol = "TCP"
     ports = "80"
 }
 ```
