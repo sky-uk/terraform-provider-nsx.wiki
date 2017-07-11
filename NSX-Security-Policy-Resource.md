@@ -16,9 +16,9 @@ resource "nsx_security_policy" "web" {
 The following arguments are supported:
 
 * `name` - (Required) Name of security policy.
-* `description` - (Required) Description of policy.
+* `description` - (Optional) Description of policy.
 * `precedence` - (Required) Importance of the rule.
-* `securitygroups` - (Required) List of security groups to attach policy
+* `securitygroups` - (Optional) Comma separated list of security groups to attach policy
  to.
 
 
