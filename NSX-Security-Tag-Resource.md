@@ -4,7 +4,7 @@ security groups and virtual machines.
 #### Example Usage
 
 ```terra
-resource "nsx_security_tag "web" {
+resource "nsx_security_tag" "web" {
     name = "tf_security_tag"
     desc = "TF Security Tag for web hosts"
 }
@@ -28,7 +28,7 @@ virtual machines.
 #### Example Usage
 
 ```terra
-resource "nsx_security_tag_attachment "web" {
+resource "nsx_security_tag_attachment" "web" {
     name = "tf_security_tag_attachment_1"
     tagid = ["securitytag-1","securitytag-2"]
     moid = "vm-1"
