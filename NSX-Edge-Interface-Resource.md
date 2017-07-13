@@ -18,7 +18,7 @@ resource "nsx_edge_interface" "edge_interface" {
 #### Argument Reference
 
 The following arguments are supported:
- 
+
 * `edgeid` - (Required) The NSX Edge ID for the Distributed Logical Router (DLR) we wish to use.
 * `name` - (Required) The name of the edge interface we want to create on the DLR.
 * `virtualwireid` - (Required) The ID of the virtual wire/logical switch (see [NSX Logical Switch](#nsx-logical-switch-resource).
@@ -26,4 +26,4 @@ The following arguments are supported:
 * `subnetmask` - (Required) Subnet mask for network.
 * `interfacetype` - (Required) The interface type.
 * `mtu` - (Required) Max transfer unit for the network.
-
+* `index` - (Computed) the vnic index of the interface
