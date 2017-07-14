@@ -4,14 +4,28 @@ interface on the Distributed Logical Router (DLR).
 #### Example Usage
 
 ```terra
-resource "nsx_edge_interface" "edge_interface" {
-    edgeid = "edge-50"
-    name = "app_virtualwire_one"
-    virtualwireid = "virtualwire-271"
-    gateway = "10.10.10.1"
-    subnetmask = "255.255.255.0"
+
+resource "nsx_logical_switch" "virtual_wire1" {
+    desc     = "Terraform managed Logical Switch"
+    name     = "logical_switch1"
+    tenantid = "tf_testid"
+    scopeid  = "vdnscope-1"
+    controlplanemode = "UNICAST_MODE"
+}
+
+resource "nsx_edge_interface" "testInterface" {
+    edgeid = "edge-7"
+    name = "edge_interface200"
+    isconnected = true
+    connectedtoid = "${nsx_logical_switch.virtual_wire1.id}"
     interfacetype = "internal"
-    mtu = "1500"
+    mtu = 1500
+    addressgroups = [
+        {
+           "primaryaddress" = "10.152.182.1"
+           "subnetmask"     = "255.255.255.0"
+        },
+    ]
 }
 ```
 
