@@ -21,9 +21,12 @@ The following arguments are supported:
 
 * `edgeid` - (Required) The NSX Edge ID for the Distributed Logical Router (DLR) we wish to use.
 * `name` - (Required) The name of the edge interface we want to create on the DLR.
-* `virtualwireid` - (Required) The ID of the virtual wire/logical switch (see [NSX Logical Switch](#nsx-logical-switch-resource).
-* `gateway` - (Required) Gateway for network.
-* `subnetmask` - (Required) Subnet mask for network.
+* `connectedtoid` - (Required) The ID of the virtual wire/logical switch (see [NSX Logical Switch](#nsx-logical-switch-resource).
+* `isconnected` - (optional, false by default) - if the interface is connected to the virtual wire/logical switch
 * `interfacetype` - (Required) The interface type.
 * `mtu` - (Required) Max transfer unit for the network.
 * `index` - (Computed) the vnic index of the interface
+* `label` - (Computed) a unique label associated to the interface
+* `addressgroups` - (Required) - a list of network IP addresses (actually only 1 address can be defined per vnic), the unique entry has this data model:
+    * `primaryaddress` - (Required) Gateway for network.
+    * `subnetmask` - (Required) Subnet mask for network.
